@@ -38,8 +38,8 @@ export default class PingDeviceManagement extends DeviceManagement<PingAdapter> 
                 .replace(/[.\s]+/g, '_')
                 .replace(/:/g, '_');
 
-            // Determine connection status from current ping task
-            const task = this.adapter.getTaskByDeviceId(idName);
+            // Determine connection status from current ping task: by address, so that "use name" does not matter (#459)
+            const task = this.adapter.getTaskByHost(host) || this.adapter.getTaskByDeviceId(idName);
             const isConnected = task?.online === true;
 
             const actions: DeviceAction<string>[] = [
@@ -60,7 +60,7 @@ export default class PingDeviceManagement extends DeviceManagement<PingAdapter> 
                         'zh-cn': '重新 Ping',
                     },
                     handler: async (_id: string, context: ActionContext): Promise<{ refresh: 'devices' }> => {
-                        const online = await this.adapter.rePingDevice(idName);
+                        const online = await this.adapter.rePingDevice(idName, host);
                         if (online) {
                             await context.showMessage({
                                 en: 'Device is online',
@@ -115,7 +115,7 @@ export default class PingDeviceManagement extends DeviceManagement<PingAdapter> 
                         'zh-cn': 'Wake on LAN',
                     },
                     handler: async (_id: string, context: ActionContext): Promise<{ refresh: 'none' }> => {
-                        await this.adapter.sendWoLForDevice(idName);
+                        await this.adapter.sendWoLForDevice(idName, host);
                         await context.showMessage({
                             en: `Wake-on-LAN packet sent to ${mac}`,
                             de: `Wake-on-LAN-Paket an ${mac} gesendet`,

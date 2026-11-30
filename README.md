@@ -128,6 +128,9 @@ setState('ping.0.myHost.192_168_1_1', true);
 	Placeholder for the next version (at the beginning of the line):
 	### **WORK IN PROGRESS**
 -->
+### **WORK IN PROGRESS**
+- (@GermanBluefox) Device manager showed devices with 'use name' as offline (#459)
+
 ### 3.5.0 (2026-11-23)
 - (@GermanBluefox) Added the standard commands of the shared catalog: network.ping (`ping` also takes `{host}`), network.wake (`wake`, an alias of `wakeOnLan`)
 - (@GermanBluefox) Fixed: Wake-on-LAN sends the right packet also for a MAC address with "-" or without separators (e.g. `01-23-45-67-89-ab`, `0123456789AB`); only ":" worked before
