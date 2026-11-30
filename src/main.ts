@@ -813,20 +813,33 @@ class PingAdapter extends Adapter {
         });
     }
 
-    async rePingDevice(deviceId: string): Promise<boolean> {
-        const task = this.getTaskByDeviceId(deviceId);
+    /** Finds the ping task by the configured address, independent of "use name" (#459) */
+    getTaskByHost(host: string): PingTask | undefined {
+        const normalize = (addr: string): string => ping.parseAddress(addr.trim()).host;
+        const wanted = (host || '').trim();
+        if (!wanted) {
+            return undefined;
+        }
+        return (
+            this.pingTaskList.find(task => task.host.trim() === wanted) ||
+            this.pingTaskList.find(task => normalize(task.host) === normalize(wanted))
+        );
+    }
+
+    async rePingDevice(deviceId: string, host?: string): Promise<boolean> {
+        const task = (host && this.getTaskByHost(host)) || this.getTaskByDeviceId(deviceId);
         if (!task) {
-            this.log.warn(`Cannot re-ping: device "${deviceId}" not found`);
+            this.log.warn(`Cannot re-ping: device "${host || deviceId}" not found`);
             return false;
         }
         this.log.info(`Re-ping requested for ${task.host}`);
         return this.pingSingleDevice(task, 0);
     }
 
-    async sendWoLForDevice(deviceId: string): Promise<void> {
-        const task = this.getTaskByDeviceId(deviceId);
+    async sendWoLForDevice(deviceId: string, host?: string): Promise<void> {
+        const task = (host && this.getTaskByHost(host)) || this.getTaskByDeviceId(deviceId);
         if (!task) {
-            this.log.warn(`Cannot send WoL: device "${deviceId}" not found`);
+            this.log.warn(`Cannot send WoL: device "${host || deviceId}" not found`);
             return;
         }
         await this.sendWakeOnLan(task);
