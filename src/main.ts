@@ -48,6 +48,8 @@ interface PingTask {
     host: string;
     extendedInfo: boolean;
     stateAlive: string;
+    /** Read-only state with role `indicator.maintenance.unreach`, always `!alive` (#490) */
+    stateUnreach: string;
     stateTime?: string;
     stateRps?: string;
     online?: boolean;
@@ -748,6 +750,7 @@ class PingAdapter extends Adapter {
         }
         if (task.extendedInfo) {
             await this.setStateAsync(task.stateAlive, { val: result.alive, ack: true });
+            await this.setStateAsync(task.stateUnreach, { val: !result.alive, ack: true });
             await this.setStateAsync(task.stateTime!, {
                 val: result.ms === null ? null : result.ms / 1000,
                 ack: true,
@@ -760,6 +763,7 @@ class PingAdapter extends Adapter {
             await this.setStateAsync(task.stateRps!, { val: rps, ack: true });
         } else {
             await this.setStateAsync(task.stateAlive, { val: result.alive, ack: true });
+            await this.setStateAsync(task.stateUnreach, { val: !result.alive, ack: true });
         }
     }
 
@@ -972,6 +976,7 @@ class PingAdapter extends Adapter {
             const channelID: ObjId = { device: hostDevice, channel: idName, state: '' };
 
             const stateAliveID: ObjId = { device: hostDevice, channel: idName, state: 'alive' };
+            const stateUnreachID: ObjId = { device: hostDevice, channel: idName, state: 'unreachable' };
             const stateTimeID: ObjId = { device: hostDevice, channel: idName, state: 'time' };
             const stateRpsID: ObjId = { device: hostDevice, channel: idName, state: 'rps' };
             return {
@@ -981,6 +986,7 @@ class PingAdapter extends Adapter {
                     udpWake: !!config.use_hping3,
                     packetSize: ping.parsePacketSize(config.packetSize).size,
                     stateAlive: this.buildId(stateAliveID),
+                    stateUnreach: this.buildId(stateUnreachID),
                     stateTime: this.buildId(stateTimeID),
                     stateRps: this.buildId(stateRpsID),
                 },
@@ -1007,6 +1013,22 @@ class PingAdapter extends Adapter {
                             write: true,
                             role: 'indicator.reachable',
                             desc: `Ping state of ${host}`,
+                        },
+                        native: {
+                            host,
+                        },
+                    },
+                    {
+                        _id: this.buildId(stateUnreachID),
+                        type: 'state',
+                        common: {
+                            name: `${name || host} unreachable`,
+                            def: false,
+                            type: 'boolean',
+                            read: true,
+                            write: false,
+                            role: 'indicator.maintenance.unreach',
+                            desc: `Inverted ping state of ${host}`,
                         },
                         native: {
                             host,
@@ -1052,6 +1074,8 @@ class PingAdapter extends Adapter {
             };
         }
         const stateID: ObjId = { device: hostDevice, channel: '', state: idName };
+        // sibling of the alive state, as its ID cannot change without breaking existing scripts
+        const stateUnreachID: ObjId = { device: hostDevice, channel: '', state: `${idName}_unreachable` };
         return {
             ping_task: {
                 host: config.ip.trim(),
@@ -1059,6 +1083,7 @@ class PingAdapter extends Adapter {
                 udpWake: !!config.use_hping3,
                 packetSize: ping.parsePacketSize(config.packetSize).size,
                 stateAlive: this.buildId(stateID),
+                stateUnreach: this.buildId(stateUnreachID),
             },
             states: [
                 {
@@ -1072,6 +1097,22 @@ class PingAdapter extends Adapter {
                         write: true,
                         role: 'indicator.reachable',
                         desc: `Ping state of ${host}`,
+                    },
+                    native: {
+                        host,
+                    },
+                },
+                {
+                    _id: this.buildId(stateUnreachID),
+                    type: 'state',
+                    common: {
+                        name: `${name || host} unreachable`,
+                        def: false,
+                        type: 'boolean',
+                        read: true,
+                        write: false,
+                        role: 'indicator.maintenance.unreach',
+                        desc: `Inverted ping state of ${host}`,
                     },
                     native: {
                         host,
