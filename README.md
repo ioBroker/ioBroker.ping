@@ -122,12 +122,24 @@ setState('ping.0.myHost.192_168_1_1', false);
 setState('ping.0.myHost.192_168_1_1', true);
 ```
 
+## State `unreachable`
+
+Next to every alive state (role `indicator.reachable`) the adapter creates a read-only state with the role `indicator.maintenance.unreach`. Its value is always the inverted alive state (`true` = the device does not answer). It is used by the type detector (vis, iot) to detect the online/offline status of a device.
+
+- With **"Extended Info"**: `ping.0.myHost.192_168_1_1.unreachable` next to `ping.0.myHost.192_168_1_1.alive`
+- Without: `ping.0.myHost.192_168_1_1_unreachable` next to `ping.0.myHost.192_168_1_1`
+
+The alive state stays as it is, including writing `false`/`true` to it.
+
 ## Changelog
 
 <!--
 	Placeholder for the next version (at the beginning of the line):
 	### **WORK IN PROGRESS**
 -->
+### **WORK IN PROGRESS**
+- (@GermanBluefox) Added state `unreachable` with role `indicator.maintenance.unreach` for every host (#490)
+
 ### 3.5.0 (2026-11-23)
 - (@GermanBluefox) Added the standard commands of the shared catalog: network.ping (`ping` also takes `{host}`), network.wake (`wake`, an alias of `wakeOnLan`)
 - (@GermanBluefox) Fixed: Wake-on-LAN sends the right packet also for a MAC address with "-" or without separators (e.g. `01-23-45-67-89-ab`, `0123456789AB`); only ":" worked before

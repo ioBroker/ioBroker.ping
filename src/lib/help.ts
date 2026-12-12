@@ -68,6 +68,8 @@ the option "No host name in state name"; dots, colons and spaces of the address 
 with "Use name"). With "Extended Info" it is a channel with alive, time (round trip in seconds) and rps.
 alive true = the device answers. Writing false (ack false) checks the device now; writing true sends Wake-on-LAN
 to it (MAC from the network browse or from ARP; without a known MAC nothing is sent).
+Next to each alive state a read-only state is always !alive: <channel>.unreachable with "Extended Info", else
+<address>_unreachable.
 
 How to talk to the user:
 - Name devices by the name of their object, not by the ID or the IP address.
