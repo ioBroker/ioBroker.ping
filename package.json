@@ -59,7 +59,8 @@
     "LICENSE"
   ],
   "scripts": {
-    "test:integration": "mocha --exit",
+    "test:integration": "mocha test/integration.js --exit && npm run test:legacy",
+    "test:legacy": "mocha --exit --ignore test/integration.js",
     "test:package": "mocha test/package.test.js --exit",
     "test": "npm run test:integration",
     "build:tsc": "tsc -p tsconfig.build.json",
