@@ -96,6 +96,10 @@ sendTo('ping.0', 'wakeOnLan', { mac: '01:23:45:67:89:AB', ip: '192.168.1.255' },
 
 `ping {host}` and `wake {mac, ip?}` follow the shared catalog of commands for network adapters (`network.ping`, `network.wake`) and carry `standard` in `commands`: `wake` does the same as `wakeOnLan` and answers `{ok: true, mac, ip?}` or `{error, reason: 'BAD_REQUEST'}`.
 
+## Role of the alive states
+
+The alive states have the role `sensor.presence`: they tell whether a device (e.g. a phone) is in the network at the moment. So they are detected as presence sensors, and the system health of admin does not report a device that is switched off or away as unreachable. Existing objects get the new role on the next start of the adapter; IDs and values stay the same.
+
 ## Writing to alive states
 
 Every device state is writable and reacts to unacknowledged writes:
@@ -128,6 +132,9 @@ setState('ping.0.myHost.192_168_1_1', true);
 	Placeholder for the next version (at the beginning of the line):
 	### **WORK IN PROGRESS**
 -->
+### **WORK IN PROGRESS**
+- (@GermanBluefox) The alive states have the role `sensor.presence` instead of `indicator.reachable`. The system health of admin no longer reports a device that does not answer as unreachable
+
 ### 3.5.0 (2026-11-23)
 - (@GermanBluefox) Added the standard commands of the shared catalog: network.ping (`ping` also takes `{host}`), network.wake (`wake`, an alias of `wakeOnLan`)
 - (@GermanBluefox) Fixed: Wake-on-LAN sends the right packet also for a MAC address with "-" or without separators (e.g. `01-23-45-67-89-ab`, `0123456789AB`); only ":" worked before
