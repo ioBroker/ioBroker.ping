@@ -160,7 +160,7 @@ setState('ping.0.myHost.192_168_1_1', true);
 
 The MIT License (MIT)
 
-Copyright (c) 2014-2026, @GermanBluefox <dogafox@gmail.com>
+Copyright (c) 2014-2027, @GermanBluefox <dogafox@gmail.com>
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
