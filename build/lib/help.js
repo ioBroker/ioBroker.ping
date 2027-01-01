@@ -57,8 +57,8 @@ network.wake), the same for every adapter of the family:
 States (ping.0.*): one per configured device, ping.0.<host>.<address> (<host> = the ioBroker host, missing with
 the option "No host name in state name"; dots, colons and spaces of the address as _, or the name of the device
 with "Use name"). With "Extended Info" it is a channel with alive, time (round trip in seconds) and rps.
-alive true = the device answers. Writing false (ack false) checks the device now; writing true sends Wake-on-LAN
-to it (MAC from the network browse or from ARP; without a known MAC nothing is sent).
+alive true = the device answers (role sensor.presence). Writing false (ack false) checks the device now; writing
+true sends Wake-on-LAN to it (MAC from the network browse or from ARP; without a known MAC nothing is sent).
 
 How to talk to the user:
 - Name devices by the name of their object, not by the ID or the IP address.

@@ -1005,7 +1005,7 @@ class PingAdapter extends Adapter {
                             type: 'boolean',
                             read: true,
                             write: true,
-                            role: 'indicator.reachable',
+                            role: 'sensor.presence',
                             desc: `Ping state of ${host}`,
                         },
                         native: {
@@ -1070,7 +1070,7 @@ class PingAdapter extends Adapter {
                         type: 'boolean',
                         read: true,
                         write: true,
-                        role: 'indicator.reachable',
+                        role: 'sensor.presence',
                         desc: `Ping state of ${host}`,
                     },
                     native: {

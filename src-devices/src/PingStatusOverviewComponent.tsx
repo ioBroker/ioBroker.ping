@@ -9,7 +9,7 @@
 // current state.
 //
 // Discovery: enumerates all states under the configured ping instance whose role is
-// `indicator.reachable`. That captures both extended-info devices (where the alive state
+// `sensor.presence`. That captures both extended-info devices (where the alive state
 // lives at `<channel>.alive`) and simple-mode devices (where the alive state IS the
 // channel id) without having to special-case them. Each device's parent object (channel
 // for extended, host-device for simple) is read for icon/color/name metadata.
@@ -209,7 +209,7 @@ export class PingStatusOverviewComponent extends WidgetGeneric<PingStatusOvervie
 
     /**
      * Walk the object tree under the configured instance, find every state with role
-     * `indicator.reachable` (i.e. an alive boolean produced by the ping adapter), and
+     * `sensor.presence` (i.e. an alive boolean produced by the ping adapter), and
      * subscribe to it. Concurrently fetches the parent object for each so we can
      * surface its icon / color / name in the dialog.
      *

@@ -244,7 +244,9 @@ class PingDeviceElement extends IobWebComponent<DeviceSettings> {
             !!target &&
             (aliveObj === undefined ||
                 (aliveObj?.type === 'state' &&
-                    (aliveObj.common.role === 'indicator.reachable' || !!aliveObj.native?.host)));
+                    (aliveObj.common.role === 'sensor.presence' ||
+                        aliveObj.common.role === 'indicator.reachable' ||
+                        !!aliveObj.native?.host)));
         if (!target || !isDevice) {
             this.#root.render(
                 <Hint
