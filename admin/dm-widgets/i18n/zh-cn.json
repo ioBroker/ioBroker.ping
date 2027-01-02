@@ -8,8 +8,6 @@
     "pingip_offline": "离线",
     "pingip_unknown": "未知",
     "pingip_no_device": "无设备",
-    "pingip_copy": "复制 IP",
-
     "PingStatusOverview": "Ping 状态概览",
     "pingstat_instance": "Ping 适配器实例",
     "pingstat_hideDisabled": "隐藏已禁用的设备",

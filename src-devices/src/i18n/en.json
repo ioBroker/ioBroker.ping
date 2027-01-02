@@ -8,12 +8,10 @@
     "pingip_offline": "Offline",
     "pingip_unknown": "Unknown",
     "pingip_no_device": "No device",
-    "pingip_copy": "Copy IP",
     "pingip_name": "Name",
     "pingip_icon": "Icon",
     "pingip_ms": "ms",
     "pingip_hideIP": "Hide IP address",
-
     "PingStatusOverview": "Ping status overview",
     "pingstat_instance": "Ping adapter instance",
     "pingstat_hideDisabled": "Hide disabled devices",

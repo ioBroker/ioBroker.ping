@@ -8,8 +8,6 @@
     "pingip_offline": "Не в сети",
     "pingip_unknown": "Неизвестно",
     "pingip_no_device": "Нет устройства",
-    "pingip_copy": "Копировать IP",
-
     "PingStatusOverview": "Обзор статуса Ping",
     "pingstat_instance": "Экземпляр адаптера Ping",
     "pingstat_hideDisabled": "Скрыть отключенные устройства",

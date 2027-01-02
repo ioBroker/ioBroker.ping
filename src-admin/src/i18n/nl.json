@@ -3,7 +3,6 @@
   "custom_ping_browse": "Bladeren",
   "custom_ping_interface": "Interface",
   "custom_ping_ip": "IP-adres",
-  "custom_ping_not_alive": "Ping-instantie is niet actief",
   "custom_ping_select_interface": "Selecteer interface",
   "custom_ping_title": "Blader door IP-adressen van één interface",
   "custom_ping_stop": "Stop",
@@ -12,6 +11,5 @@
   "custom_ping_vendor": "Fabrikant",
   "custom_ping_ignore": "Negeren voor meldingen",
   "custom_ping_range_begin": "Bereik start",
-  "custom_ping_range_end": "Bereik einde",
   "custom_ping_range_length": "Bereiklengte"
 }

@@ -8,8 +8,6 @@
     "pingip_offline": "Offline",
     "pingip_unknown": "Onbekend",
     "pingip_no_device": "Geen apparaat",
-    "pingip_copy": "IP kopiëren",
-
     "PingStatusOverview": "Ping-statusoverzicht",
     "pingstat_instance": "Ping-adapterinstantie",
     "pingstat_hideDisabled": "Uitgeschakelde apparaten verbergen",

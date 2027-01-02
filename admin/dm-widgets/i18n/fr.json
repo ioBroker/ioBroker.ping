@@ -8,8 +8,6 @@
     "pingip_offline": "Hors ligne",
     "pingip_unknown": "Inconnu",
     "pingip_no_device": "Aucun appareil",
-    "pingip_copy": "Copier l'IP",
-
     "PingStatusOverview": "Aperçu du statut Ping",
     "pingstat_instance": "Instance de l'adaptateur Ping",
     "pingstat_hideDisabled": "Masquer les appareils désactivés",
