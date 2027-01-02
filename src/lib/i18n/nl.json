@@ -1,7 +1,10 @@
 {
     "New devices found": "Nieuwe apparaten gevonden",
-    "Notification is not actual. All found devices are already added.": "Notificatie is niet actueel. Alle gevonden apparaten zijn al toegevoegd.",
-    "Open settings": "Instellingen openen",
+    "Notification is not actual. All found devices are already added.": "Deze melding is verouderd. Alle gevonden apparaten zijn al toegevoegd.",
     "Save settings": "Instellingen opslaan",
-    "Saved": "Opgeslagen"
+    "Saved": "Opgeslagen",
+    "Open settings": "Instellingen openen",
+    "Instance is offline": "Instantie is offline",
+    "%s new devices found": "%s nieuwe apparaten gevonden",
+    "New device found": "Nieuw apparaat gevonden"
 }

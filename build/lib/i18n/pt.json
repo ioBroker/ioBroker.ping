@@ -1,7 +1,10 @@
 {
     "New devices found": "Novos dispositivos encontrados",
-    "Notification is not actual. All found devices are already added.": "A notificação não é real. Todos os dispositivos encontrados já foram adicionados.",
-    "Open settings": "Abrir configurações",
+    "Notification is not actual. All found devices are already added.": "Esta notificação está desatualizada. Todos os dispositivos encontrados já foram adicionados.",
     "Save settings": "Salvar configurações",
-    "Saved": "Salvo"
+    "Saved": "Salvo",
+    "Open settings": "Abrir configurações",
+    "Instance is offline": "A instância está offline",
+    "%s new devices found": "%s novos dispositivos encontrados",
+    "New device found": "Novo dispositivo encontrado"
 }

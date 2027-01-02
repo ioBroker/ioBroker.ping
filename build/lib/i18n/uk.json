@@ -1,0 +1,10 @@
+{
+    "New devices found": "Знайдено нові пристрої",
+    "Notification is not actual. All found devices are already added.": "Це сповіщення застаріло. Усі знайдені пристрої вже додано.",
+    "Save settings": "Зберегти налаштування",
+    "Saved": "Збережено",
+    "Open settings": "Відкрити налаштування",
+    "Instance is offline": "Екземпляр офлайн",
+    "%s new devices found": "Знайдено нових пристроїв: %s",
+    "New device found": "Знайдено новий пристрій"
+}

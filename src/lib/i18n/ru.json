@@ -1,7 +1,10 @@
 {
     "New devices found": "Найдены новые устройства",
-    "Notification is not actual. All found devices are already added.": "Уведомление не актуально. Все найденные устройства уже добавлены.",
-    "Open settings": "Открыть настройки",
+    "Notification is not actual. All found devices are already added.": "Это уведомление устарело. Все найденные устройства уже добавлены.",
     "Save settings": "Сохранить настройки",
-    "Saved": "Сохранено"
+    "Saved": "Сохранено",
+    "Open settings": "Открыть настройки",
+    "Instance is offline": "Экземпляр не в сети",
+    "%s new devices found": "Найдено новых устройств: %s",
+    "New device found": "Найдено новое устройство"
 }
