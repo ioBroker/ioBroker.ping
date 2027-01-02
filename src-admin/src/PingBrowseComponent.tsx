@@ -322,7 +322,7 @@ export default class PingBrowseComponent extends ConfigGeneric<ConfigGenericProp
                                         key={item.ip}
                                         value={item.ip}
                                     >
-                                        {`${item.name} - ${item.ip} (${len} ${I18n.t('custom_ping_ips')})`}
+                                        {`${item.name} - ${item.ip} (${I18n.t('custom_ping_ips')}: ${len})`}
                                     </MenuItem>
                                 );
                             })}

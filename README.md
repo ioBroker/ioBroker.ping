@@ -130,6 +130,7 @@ setState('ping.0.myHost.192_168_1_1', true);
 -->
 ### **WORK IN PROGRESS**
 - (@Apollon77) Revised all texts and the translations
+- (@Apollon77) Fixed the grammar of the device and address counts
 
 ### 3.5.0 (2026-11-23)
 - (@GermanBluefox) Added the standard commands of the shared catalog: network.ping (`ping` also takes `{host}`), network.wake (`wake`, an alias of `wakeOnLan`)

@@ -78,7 +78,7 @@ function Summary({ entries, loading, editMode, word, onOpen }: SummaryProps): JS
     let total = ' ';
     if (!loading) {
         total = entries.length
-            ? `${entries.length} ${word('devices')}${unknown ? ` · ${unknown} ${word('unknownCount')}` : ''}`
+            ? `${word('devices')}: ${entries.length}${unknown ? ` · ${word('unknown')}: ${unknown}` : ''}`
             : word('empty');
     }
 

@@ -536,8 +536,8 @@ export class PingStatusOverviewComponent extends WidgetGeneric<PingStatusOvervie
                         variant="caption"
                         sx={{ opacity: 0.6 }}
                     >
-                        {`${all.length} ${I18n.t('pingstat_devices')}${
-                            unknown > 0 ? ` · ${unknown} ${I18n.t('pingstat_unknown', 'unknown')}` : ''
+                        {`${I18n.t('pingstat_devices')}: ${all.length}${
+                            unknown > 0 ? ` · ${I18n.t('pingstat_unknown')}: ${unknown}` : ''
                         }`}
                     </Typography>
                 ) : (
