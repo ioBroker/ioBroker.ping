@@ -1,15 +1,16 @@
 {
-    "custom_ping_add": "Agregar direcciones IP seleccionadas",
-    "custom_ping_browse": "Navegar",
+    "custom_ping_title": "Explorar las direcciones IP de una interfaz",
     "custom_ping_interface": "Interfaz",
-    "custom_ping_ip": "Dirección IP",
     "custom_ping_select_interface": "Seleccionar interfaz",
-    "custom_ping_title": "Explorar direcciones IP de una interfaz",
-    "custom_ping_stop": "Detener",
-    "custom_ping_ips": "Direcciones IP",
+    "custom_ping_browse": "Explorar",
+    "custom_ping_add": "Añadir las direcciones IP seleccionadas",
+    "custom_ping_ip": "Dirección IP",
+    "custom_ping_stop": "Detener exploración",
+    "custom_ping_ips": "direcciones IP",
     "custom_ping_mac": "Dirección MAC",
     "custom_ping_vendor": "Fabricante",
-    "custom_ping_ignore": "Ignorar notificaciones",
-    "custom_ping_range_begin": "Inicio de rango",
-    "custom_ping_range_length": "Longitud del rango"
+    "custom_ping_ignore": "Ignorar en las notificaciones",
+    "custom_ping_range_begin": "Inicio del rango",
+    "custom_ping_range_length": "Longitud del rango",
+    "custom_ping_select_all": "Seleccionar todo"
 }

@@ -48,7 +48,7 @@ For this, you need to add the following line to the `/etc/sudoers` file with `su
 
 Or you can allow the ping execution by `sudo setcap cap_net_raw+ep /bin/ping` command.
 
-You must install `setcap` with `sudo apt-get install libcap2-bin` before if `setcup` not found.
+If `setcap` is not found, install it first with `sudo apt-get install libcap2-bin`.
 
 ## Waking sleeping devices (e.g. iPhones)
 
@@ -128,6 +128,9 @@ setState('ping.0.myHost.192_168_1_1', true);
 	Placeholder for the next version (at the beginning of the line):
 	### **WORK IN PROGRESS**
 -->
+### **WORK IN PROGRESS**
+- (@Apollon77) Revised all texts and the translations
+
 ### 3.5.0 (2026-11-23)
 - (@GermanBluefox) Added the standard commands of the shared catalog: network.ping (`ping` also takes `{host}`), network.wake (`wake`, an alias of `wakeOnLan`)
 - (@GermanBluefox) Fixed: Wake-on-LAN sends the right packet also for a MAC address with "-" or without separators (e.g. `01-23-45-67-89-ab`, `0123456789AB`); only ":" worked before

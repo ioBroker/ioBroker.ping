@@ -1,7 +1,10 @@
 {
     "New devices found": "发现新设备",
-    "Notification is not actual. All found devices are already added.": "通知不真实。所有找到的设备均已添加。",
-    "Open settings": "打开设置",
+    "Notification is not actual. All found devices are already added.": "此通知已过时。所有发现的设备均已添加。",
     "Save settings": "保存设置",
-    "Saved": "已保存"
+    "Saved": "已保存",
+    "Open settings": "打开设置",
+    "Instance is offline": "实例离线",
+    "%s new devices found": "发现 %s 个新设备",
+    "New device found": "发现 1 个新设备"
 }

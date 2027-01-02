@@ -1,6 +1,6 @@
 {
-    "PingIpAddress": "Adresse IP Ping",
-    "pingip_instance": "Instance de l'adaptateur Ping",
+    "PingIpAddress": "Adresse IP ping",
+    "pingip_instance": "Instance de l'adaptateur ping",
     "pingip_device": "Appareil",
     "pingip_showName": "Afficher le nom de l'appareil",
     "pingip_showResponseTime": "Afficher le temps de réponse",
@@ -8,8 +8,12 @@
     "pingip_offline": "Hors ligne",
     "pingip_unknown": "Inconnu",
     "pingip_no_device": "Aucun appareil",
-    "PingStatusOverview": "Aperçu du statut Ping",
-    "pingstat_instance": "Instance de l'adaptateur Ping",
+    "pingip_name": "Nom",
+    "pingip_icon": "Icône",
+    "pingip_ms": "ms",
+    "pingip_hideIP": "Masquer l'adresse IP",
+    "PingStatusOverview": "Aperçu de l'état ping",
+    "pingstat_instance": "Instance de l'adaptateur ping",
     "pingstat_hideDisabled": "Masquer les appareils désactivés",
     "pingstat_online": "En ligne",
     "pingstat_offline": "Hors ligne",
@@ -18,7 +22,7 @@
     "pingstat_empty": "Aucun appareil ping configuré",
     "pingstat_dialog_title": "Appareils ping",
     "pingstat_online_since": "En ligne depuis",
-    "pingstat_offline_since": "Hors ligne depuis",
+    "pingstat_offline_since": "Vu pour la dernière fois",
     "pingstat_no_data": "Pas encore de données",
     "pingstat_close": "Fermer"
 }
