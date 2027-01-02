@@ -6,7 +6,7 @@
   "custom_ping_add": "添加所选 IP 地址",
   "custom_ping_ip": "IP 地址",
   "custom_ping_stop": "停止扫描",
-  "custom_ping_ips": "个 IP 地址",
+  "custom_ping_ips": "IP 地址",
   "custom_ping_mac": "MAC 地址",
   "custom_ping_vendor": "制造商",
   "custom_ping_ignore": "通知时忽略",

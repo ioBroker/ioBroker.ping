@@ -17,7 +17,7 @@
     "pingstat_hideDisabled": "Deaktivierte Geräte ausblenden",
     "pingstat_online": "Online",
     "pingstat_offline": "Offline",
-    "pingstat_unknown": "unbekannt",
+    "pingstat_unknown": "Unbekannt",
     "pingstat_devices": "Geräte",
     "pingstat_empty": "Keine Ping-Geräte konfiguriert",
     "pingstat_dialog_title": "Ping-Geräte",
